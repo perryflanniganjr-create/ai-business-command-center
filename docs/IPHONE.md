@@ -33,7 +33,7 @@ After the application is served over HTTPS from a host you approve:
 4. Confirm the name `SOVEREIGN`.
 5. Launch it from the home screen for the standalone display.
 
-The icon is the gold crown inside the crimson intelligence ring.
+The icon is the singularity intelligence core: a black void with a crimson event horizon and antique-gold orbital accents.
 
 ## Configure without a computer
 

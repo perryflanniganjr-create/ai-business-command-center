@@ -76,7 +76,7 @@ function EmpireInner() {
           <Glass className="grid gap-2">
             <div className="flex items-center justify-between gap-3">
               <div className="flex items-center gap-3">
-                <span className="grid h-11 w-11 place-items-center rounded-full border border-[#d4af37]/50 display text-xs gold-text">{business.logoMark}</span>
+                <span className="grid h-11 w-11 place-items-center rounded-full border border-[#b8860b]/50 display text-xs gold-text">{business.logoMark}</span>
                 <div>
                   <p>{business.name}</p>
                   <p className="text-sm muted">{business.description}</p>

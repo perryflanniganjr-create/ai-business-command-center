@@ -9,7 +9,7 @@ export function Eyebrow({ children }: { children: ReactNode }) {
 }
 
 export function Badge({ children, tone = "gold" }: { children: ReactNode; tone?: "gold" | "crimson" | "muted" }) {
-  const color = tone === "crimson" ? "border-[#c1121f] text-[#f0d58c]" : tone === "muted" ? "border-white/15 text-white/70" : "border-[#d4af37]/50 text-[#f0d58c]";
+  const color = tone === "crimson" ? "border-[#ff0033] text-[#d7b56d]" : tone === "muted" ? "border-white/15 text-white/70" : "border-[#b8860b]/50 text-[#d7b56d]";
   return <span className={`inline-flex rounded-full border px-2 py-1 text-[0.65rem] uppercase tracking-[0.12em] ${color}`}>{children}</span>;
 }
 

@@ -1,8 +1,9 @@
 "use client";
 
-import { useEffect, useState, useSyncExternalStore } from "react";
+import { useEffect, useState, useSyncExternalStore, type CSSProperties } from "react";
 import { useSession } from "@/lib/session";
 import { useSovereign } from "@/lib/store";
+import { SingularityCore } from "./SingularityCore";
 import { Button } from "./ui";
 
 const STEPS = [
@@ -13,6 +14,17 @@ const STEPS = [
   "SYNCHRONIZING PERSONNEL",
   "AWAITING COMMAND",
 ];
+
+const PARTICLES = Array.from({ length: 16 }, (_, index) => {
+  const angle = (index / 16) * Math.PI * 2;
+  const radius = 118 + (index % 4) * 16;
+  return {
+    id: index,
+    x: Math.cos(angle) * radius,
+    y: Math.sin(angle) * radius,
+    delay: (index % 5) * 80,
+  };
+});
 
 function subscribeStartup() {
   return () => undefined;
@@ -69,8 +81,18 @@ export function StartupSequence() {
   return (
     <div className="startup">
       <div className="grid w-full max-w-md gap-6 text-center">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/icons/icon-192.png" alt="S.O.V.E.R.E.I.G.N. emblem" className="mx-auto h-28 w-28 rounded-full" />
+        <div className="startup-core">
+          {state.settings.reducedMotion
+            ? null
+            : PARTICLES.map((particle) => (
+                <span
+                  key={particle.id}
+                  className="startup-particle"
+                  style={{ "--px": `${particle.x}px`, "--py": `${particle.y}px`, animationDelay: `${particle.delay}ms` } as CSSProperties}
+                />
+              ))}
+          <SingularityCore state={stepIndex < STEPS.length - 1 ? "processing" : "standby"} reducedMotion={state.settings.reducedMotion} size="startup" />
+        </div>
         <div>
           <p className="display text-xl gold-text">S.O.V.E.R.E.I.G.N.</p>
           <p className="mt-3 display text-sm champagne startup-line" key={STEPS[stepIndex]}>

@@ -1,9 +1,9 @@
 import type { Metadata, Viewport } from "next";
-import { Cinzel, Outfit } from "next/font/google";
+import { Orbitron, Outfit } from "next/font/google";
 import { AppShell } from "@/components/AppShell";
 import "./globals.css";
 
-const display = Cinzel({ subsets: ["latin"], variable: "--font-display" });
+const display = Orbitron({ subsets: ["latin"], variable: "--font-display" });
 const sans = Outfit({ subsets: ["latin"], variable: "--font-sans" });
 
 export const metadata: Metadata = {
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#080808",
+  themeColor: "#030303",
   width: "device-width",
   initialScale: 1,
   viewportFit: "cover",

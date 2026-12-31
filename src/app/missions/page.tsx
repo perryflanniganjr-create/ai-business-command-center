@@ -101,7 +101,7 @@ function MissionsInner() {
             {state.missions
               .filter((mission) => mission.status === status)
               .map((mission) => (
-                <Link key={mission.id} href={`/missions/${mission.id}`} className="rounded-2xl border border-[#d4af37]/25 p-3">
+                <Link key={mission.id} href={`/missions/${mission.id}`} className="rounded-2xl border border-[#b8860b]/25 p-3">
                   <p className="text-sm">{mission.title}</p>
                   <div className="mt-2 flex gap-2">
                     <Badge tone={mission.priority === "critical" ? "crimson" : "gold"}>{mission.priority}</Badge>

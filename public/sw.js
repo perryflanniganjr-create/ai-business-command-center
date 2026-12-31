@@ -1,4 +1,4 @@
-const CACHE = "sovereign-shell-v1";
+const CACHE = "sovereign-shell-v2";
 const SHELL = ["/", "/manifest.webmanifest", "/icons/icon-192.png", "/icons/apple-touch-icon.png"];
 
 self.addEventListener("install", (event) => {

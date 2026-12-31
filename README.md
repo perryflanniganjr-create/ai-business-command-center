@@ -10,8 +10,9 @@ S.O.V.E.R.E.I.G.N. is a private, mobile-first executive intelligence headquarter
 
 Implemented:
 
-- Cinematic startup sequence with skip and disable controls
-- Animated intelligence core whose state follows actual interface activity
+- Cinematic startup sequence with converging crimson particles, plus skip and disable controls
+- Animated singularity core whose state follows actual interface activity
+- Void-black, infernal-red, and antique-gold visual identity with no crown or royal imagery
 - Executive command center with local briefing figures
 - Voice and text command interface
 - Empire, Personnel, Missions, Authorization, and supporting modules

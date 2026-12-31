@@ -4,7 +4,7 @@ The repository began with a README only. Phase 1 therefore builds the headquarte
 
 ## Priorities
 
-1. Black, gold, and crimson visual identity
+1. Void-black, infernal-red, and antique-gold visual identity with a singularity core
 2. Animated intelligence core tied to real interface state
 3. iPhone-first layout, safe areas, and PWA foundation
 4. Working navigation across every major module

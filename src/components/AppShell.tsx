@@ -7,6 +7,7 @@ import { moduleFromPath } from "@/lib/commands";
 import { SessionProvider, useSession } from "@/lib/session";
 import { SovereignProvider, useSovereign } from "@/lib/store";
 import { CommandPanel } from "./CommandPanel";
+import { SingularityCore } from "./SingularityCore";
 import { StartupSequence } from "./StartupSequence";
 
 const PRIMARY = [
@@ -33,9 +34,12 @@ function ShellFrame({ children }: { children: ReactNode }) {
     <div className="sovereign-shell">
       <StartupSequence />
       <header className="flex items-center justify-between px-4 pb-3 pt-4">
-        <div>
-          <p className="display text-[0.7rem] gold-text">S.O.V.E.R.E.I.G.N.</p>
-          <p className="text-xs muted">Your Empire. Your Intelligence. Your Command.</p>
+        <div className="flex items-center gap-3">
+          <SingularityCore size="compact" reducedMotion={state.settings.reducedMotion} />
+          <div>
+            <p className="display text-[0.7rem] gold-text">S.O.V.E.R.E.I.G.N.</p>
+            <p className="text-xs muted">Your Empire. Your Intelligence. Your Command.</p>
+          </div>
         </div>
         <button type="button" className="btn btn-ghost" onClick={() => session.setCommandOpen(true)}>
           Command
@@ -47,7 +51,7 @@ function ShellFrame({ children }: { children: ReactNode }) {
         </div>
       ) : null}
       {state.emergencyStop ? (
-        <div className="mx-4 mb-4 rounded-2xl border border-[#c1121f] bg-[#780000]/40 px-4 py-3 text-sm">
+        <div className="mx-4 mb-4 rounded-2xl border border-[#ff0033] bg-[#350008] px-4 py-3 text-sm">
           Emergency stop is engaged. Local active missions were suspended. No external execution was connected.
         </div>
       ) : null}

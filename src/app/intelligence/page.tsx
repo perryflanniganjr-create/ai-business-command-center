@@ -33,7 +33,7 @@ export default function IntelligencePage() {
               <span>{money(business.revenue - business.expenses)}</span>
             </div>
             <div className="h-2 overflow-hidden rounded-full bg-white/10">
-              <div className="h-full bg-[#d4af37]" style={{ width: `${Math.min(100, Math.max(8, ((business.revenue - business.expenses) / Math.max(revenue, 1)) * 100))}%` }} />
+              <div className="h-full bg-[#b8860b]" style={{ width: `${Math.min(100, Math.max(8, ((business.revenue - business.expenses) / Math.max(revenue, 1)) * 100))}%` }} />
             </div>
           </div>
         ))}

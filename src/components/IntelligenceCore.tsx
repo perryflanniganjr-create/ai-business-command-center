@@ -1,6 +1,7 @@
 "use client";
 
 import type { CoreState } from "@/lib/types";
+import { SingularityCore } from "./SingularityCore";
 
 const LABELS: Record<CoreState, string> = {
   standby: "Standby",
@@ -24,15 +25,8 @@ export function IntelligenceCore({
 }) {
   return (
     <div className="grid justify-items-center gap-4">
-      <button type="button" className="core-stage" data-state={state} data-reduced={reducedMotion ? "true" : "false"} onClick={onOpen} aria-label={`Intelligence core, ${LABELS[state]}. Open command interface.`}>
-        <span className="core-ring outer" />
-        <span className="core-ring mid" />
-        <span className="core-ring inner" />
-        <span className="core-glow" />
-        <span className="core-emblem">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/icons/icon-512.png" alt="" className="h-full w-full object-cover" />
-        </span>
+      <button type="button" className="core-stage" onClick={onOpen} aria-label={`Intelligence core, ${LABELS[state]}. Open command interface.`}>
+        <SingularityCore state={state} reducedMotion={reducedMotion} />
       </button>
       <p className="display text-center text-[0.68rem] gold-text">{LABELS[state]}</p>
       {state === "authorization_required" ? (
